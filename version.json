@@ -1,1 +1,8 @@
-{"versionCode":99,"versionName":"1.6.19","apk":"https://raw.githubusercontent.com/elmk-builds/el-mk-docs/main/el-mk-docs.apk","sha256":"3248f11b986d32cc300358b70bd6f24256a3eb6b2b0ac7a3a0f4e585b3b2dece","size":4681656,"notes":"إصلاح فتح ملفات Word/PowerPoint/Excel القديم/CSV/TXT واسم الملف المشفّر"}
+{
+  "versionCode": 139,
+  "versionName": "1.6.59",
+  "apk": "https://raw.githubusercontent.com/elmk-builds/el-mk-docs/main/el-mk-docs.apk",
+  "sha256": "7a365fb5a3e341ad74e8928e07437c19328b8f4e70c29a96caeb36a467e40bb5",
+  "size": 4784714,
+  "notes": "كارت الفهرس بقى شريط رفيع بسطر واحد: الفهرس جاهز، وكام ملف من غير صورة. فيه سهم صغير بيوسّع قائمة أسماء الملفات اللي من غير صورة وسبب كل واحد، وبتت scrolling لو كتير، وفيه «حاول تاني» بيحاول فيهم بس. مطوي افتراضيًا فالشبكة بقت واخدة الشاشة."
+}
